@@ -1,0 +1,14 @@
+5.0
+
+# dmf-story-tracker-update skill version file.
+# Line 1 is the authoritative version string; everything below is commentary.
+# Read it with: head -1 VERSION
+#
+# Released:   2026-11-24 (v5.0)
+# Previous:   v4.0 (2026-11-24, packaged, not installed), v3.0 (2026-11-22), v2.0 (2026-11-20), v1.0 (2026-08-24)
+# History:    ./CHANGELOG.md
+#
+# Versioning rule: one whole-number increment per modification
+# (1.0 -> 2.0 -> 3.0 ...). Bump this file and add a CHANGELOG.md
+# entry in the same edit. A version bump without a changelog entry
+# is an incomplete change.

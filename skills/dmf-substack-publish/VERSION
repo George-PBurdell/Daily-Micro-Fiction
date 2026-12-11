@@ -1,0 +1,14 @@
+8.0
+
+# dmf-substack-publish skill version file.
+# Line 1 is the authoritative version string; everything below is commentary.
+# Read it with: head -1 VERSION
+#
+# Released:   2026-12-02 (v8.0)
+# Previous:   v7.0 (2026-11-24), v6.0 (2026-11-22), v5.0, v4.0 and v3.0 (2026-11-20)
+# History:    ./CHANGELOG.md
+#
+# Versioning rule: one whole-number increment per modification
+# (1.0 -> 2.0 -> 3.0 ...). Bump this file and add a CHANGELOG.md
+# entry in the same edit. A version bump without a changelog entry
+# is an incomplete change.

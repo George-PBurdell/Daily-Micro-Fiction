@@ -1,0 +1,15 @@
+15.0
+
+# dmf-story skill version file.
+# Line 1 is the authoritative version string; everything below is commentary.
+# Read it with: head -1 VERSION
+#
+# Released:   2026-11-24
+# Previous:   14.0 (2026-11-24, packaged, not installed), 13.0 (2026-11-22), 12.0 (2026-11-22), 11.0 (2026-11-20), 10.0 (2026-09-22), 9.0 (2026-09-19), 8.0 (2026-09-19), 7.0 (2026-09-12), 6.0 (2026-09-04), 5.0 (2026-08-15), 4.0 (2026-08-15), 3.0 (2026-08-16), 2.0 (2026-08-15), 1.0 (2026-05-31)
+# History:    ./CHANGELOG.md
+# Maintenance: ./references/maintenance.md
+#
+# Versioning rule: one whole-number increment per modification
+# (1.0 -> 2.0 -> 3.0 ...). Bump this file and add a CHANGELOG.md
+# entry in the same edit. A version bump without a changelog entry
+# is an incomplete change.
